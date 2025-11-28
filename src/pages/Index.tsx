@@ -14,7 +14,10 @@ import {
   Users,
   Leaf
 } from "lucide-react";
-import heroImage from "@/assets/hero-food-sharing.jpg";
+import heroImage from "@/assets/hero-professional.jpg";
+import technologyNetwork from "@/assets/technology-network.jpg";
+import logisticsTracking from "@/assets/logistics-tracking.jpg";
+import analyticsDashboard from "@/assets/analytics-dashboard.jpg";
 
 const Index = () => {
   const brandNames = [
@@ -197,8 +200,16 @@ const Index = () => {
       </section>
 
       {/* How It Works - Roles Section */}
-      <section className="py-20 lg:py-32 bg-muted/30">
-        <div className="container mx-auto px-4">
+      <section className="py-20 lg:py-32 relative overflow-hidden">
+        <div 
+          className="absolute inset-0 opacity-5"
+          style={{
+            backgroundImage: `url(${technologyNetwork})`,
+            backgroundSize: 'cover',
+            backgroundPosition: 'center',
+          }}
+        />
+        <div className="relative container mx-auto px-4">
           <div className="max-w-3xl mx-auto text-center mb-16 space-y-4">
             <h2 className="text-4xl md:text-5xl font-heading font-bold">
               How the Platform Functions
@@ -223,8 +234,26 @@ const Index = () => {
       </section>
 
       {/* Features Section */}
-      <section className="py-20 lg:py-32">
-        <div className="container mx-auto px-4">
+      <section className="py-20 lg:py-32 relative">
+        <div 
+          className="absolute right-0 top-1/4 w-1/3 h-1/2 opacity-10"
+          style={{
+            backgroundImage: `url(${logisticsTracking})`,
+            backgroundSize: 'contain',
+            backgroundPosition: 'center',
+            backgroundRepeat: 'no-repeat',
+          }}
+        />
+        <div 
+          className="absolute left-0 bottom-1/4 w-1/3 h-1/2 opacity-10"
+          style={{
+            backgroundImage: `url(${analyticsDashboard})`,
+            backgroundSize: 'contain',
+            backgroundPosition: 'center',
+            backgroundRepeat: 'no-repeat',
+          }}
+        />
+        <div className="relative container mx-auto px-4">
           <div className="max-w-3xl mx-auto text-center mb-16 space-y-4">
             <h2 className="text-4xl md:text-5xl font-heading font-bold">
               Platform Features
